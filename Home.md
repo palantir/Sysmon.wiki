@@ -11,8 +11,8 @@ Currently, Linux is the only platform for which monitoring has been implemented.
  
 ## Get it #
 
-* Clone via [github](http://github.com/palantir/sysmon/)
-* Download latest official release: [ptoss-sysmon-1.0.zip](TODO)
+* Clone via [github](/palantir/sysmon/) - `git clone git@github.com:palantir/Sysmon.git`
+* Download latest official release: [0.9-prerelase](/palantir/Sysmon/zipball/0.9-prelease)
 
 ## Build it from source #
 
