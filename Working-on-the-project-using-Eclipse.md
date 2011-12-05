@@ -3,7 +3,7 @@ Eclipse integration is pretty easy to get going:
 1. go to where you have cloned Sysmon
 1. Make sure Eclipse is not currently running
 1. Run a build using maven: `mvn` - this will ensure that all dependencies have been downloaded
-1. Run the maven Eclipse setup task: `mvn eclipse:configure-workspace -Declipse.workspace=/path/to/your/workspace`
+1. Run the maven Eclipse setup task: `mvn eclipse:configure-workspace -Declipse.workspace=/path/to/your/workspace` (depending on your maven version, you may need to specify the workspace as `-Declipse-workspace=/path/to/your/workspace` - consult your maven error messages to figure out which version to use)
 1. Fire up Eclipse and confirm that the `M2_REPO` classpath variable is set properly:
      ![Eclipse Classpath Setup Screenshot](eclipse-classpath-setup.png)
 
