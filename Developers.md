@@ -1,3 +1,8 @@
+> Disclaimer: Palantir Technologies is not affiliated with, endorsed or sponsored by [Palantir.net](http://palantir.net/), Inc.
+> Palantir.net's website is http://palantir.net
+
+![Palantir Logo](/palantir/Sysmon/wiki/palantir-masthead.png)
+
 ## Working on the project in Eclipse #
 
 See [these instructions](Working on the project using Eclipse) to get Sysmon up and running in [Eclipse](http://eclipse.org)

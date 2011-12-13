@@ -1,3 +1,8 @@
+> Disclaimer: Palantir Technologies is not affiliated with, endorsed or sponsored by [Palantir.net](http://palantir.net/), Inc.
+> Palantir.net's website is http://palantir.net
+
+![Palantir Logo](/palantir/Sysmon/wiki/palantir-masthead.png)
+
 Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/com/palantir/opensource/sysmon/example/SimpleSysmonExample.java) (as you can see, it's a lot of data):
 
      ------------------- START 2011-09-23T15:21:19-0700 -------------------
