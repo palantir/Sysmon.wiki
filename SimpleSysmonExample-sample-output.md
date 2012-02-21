@@ -54,19 +54,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.1
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289701
-     	AvailableMegabytes = 743278
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -146,32 +133,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=/,type=filesystem
      	MountPoint = /
      	DevicName = /dev/mapper/VolGroup-lv_root
@@ -226,32 +187,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -281,32 +216,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -355,19 +264,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 5
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -451,19 +347,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.1
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289701
-     	AvailableMegabytes = 743278
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -543,45 +426,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
-     sysmon.linux:devicename=/,type=filesystem
-     	MountPoint = /
-     	DevicName = /dev/mapper/VolGroup-lv_root
-     	FilesytemType = ext4
-     	TotalMegabytes = 136291
-     	UsedMegabytes = 94338
-     	AvailableMegabytes = 35031
-     	PercentageSpaceUsed = 73
-     	TotalInodes = 8863744
-     	UsedInodes = 671020
-     	AvailableInodes = 8192724
-     	PercentageInodesUsed = 8
-     
      sysmon.linux:devicename=scd0,type=io-device
      	Device = scd0
      	SamplePeriodInSeconds = 60
@@ -623,32 +467,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -678,32 +496,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -752,19 +544,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2004
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -848,19 +627,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.1
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289701
-     	AvailableMegabytes = 743278
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -940,19 +706,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
      sysmon.linux:devicename=/home/pteng,type=filesystem
      	MountPoint = /home/pteng
      	DevicName = dev-nfs.yojoe.local:/home/pteng
@@ -1020,32 +773,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -1075,32 +802,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -1149,19 +850,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2003
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -1245,19 +933,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.1
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289701
-     	AvailableMegabytes = 743278
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -1337,32 +1012,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=/,type=filesystem
      	MountPoint = /
      	DevicName = /dev/mapper/VolGroup-lv_root
@@ -1417,32 +1066,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -1472,32 +1095,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -1546,19 +1143,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2003
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -1642,19 +1226,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.1
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289701
-     	AvailableMegabytes = 743278
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -1734,32 +1305,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=/,type=filesystem
      	MountPoint = /
      	DevicName = /dev/mapper/VolGroup-lv_root
@@ -1814,32 +1359,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -1869,32 +1388,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -1943,19 +1436,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2003
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -2039,19 +1519,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.11
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289702
-     	AvailableMegabytes = 743277
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -2131,32 +1598,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=/,type=filesystem
      	MountPoint = /
      	DevicName = /dev/mapper/VolGroup-lv_root
@@ -2211,32 +1652,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -2266,32 +1681,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -2340,19 +1729,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2002
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -2436,19 +1812,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.11
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289702
-     	AvailableMegabytes = 743277
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -2528,19 +1891,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
      sysmon.linux:devicename=/home/pteng,type=filesystem
      	MountPoint = /home/pteng
      	DevicName = dev-nfs.yojoe.local:/home/pteng
@@ -2608,32 +1958,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -2663,32 +1987,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -2737,19 +2035,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2001
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -2833,19 +2118,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.11
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289702
-     	AvailableMegabytes = 743277
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -2925,32 +2197,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=/,type=filesystem
      	MountPoint = /
      	DevicName = /dev/mapper/VolGroup-lv_root
@@ -3005,32 +2251,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -3060,32 +2280,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -3134,19 +2328,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2002
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -3230,19 +2411,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.11
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289702
-     	AvailableMegabytes = 743277
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -3322,32 +2490,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
-     sysmon.linux:devicename=/home/pteng,type=filesystem
-     	MountPoint = /home/pteng
-     	DevicName = dev-nfs.yojoe.local:/home/pteng
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=/,type=filesystem
      	MountPoint = /
      	DevicName = /dev/mapper/VolGroup-lv_root
@@ -3402,32 +2544,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -3457,32 +2573,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -3531,19 +2621,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2002
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
@@ -3627,19 +2704,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	TenMinute = 0.11
      	FifteenMinute = 0.08
      
-     sysmon.linux:devicename=/mnt/bamboo,type=filesystem
-     	MountPoint = /mnt/bamboo
-     	DevicName = bamboo.yojoe.local:/home/bamboo/home/xml-data/builds
-     	FilesytemType = nfs
-     	TotalMegabytes = 3193279
-     	UsedMegabytes = 2289702
-     	AvailableMegabytes = 743277
-     	PercentageSpaceUsed = 76
-     	TotalInodes = 102592512
-     	UsedInodes = 3206442
-     	AvailableInodes = 99386070
-     	PercentageInodesUsed = 4
-     
      sysmon.linux:devicename=vboxnet0,type=net-device
      	BytesPerSecondReceived = 0
      	InterfaceName = vboxnet0
@@ -3719,19 +2783,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageServiceTimeInMillis = 0.3
      	BandwidthUtilizationPercentage = 0.0
      
-     sysmon.linux:devicename=/mnt/filer1/software,type=filesystem
-     	MountPoint = /mnt/filer1/software
-     	DevicName = //filer3.yojoe.local/Software
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
-     
      sysmon.linux:devicename=/home/pteng,type=filesystem
      	MountPoint = /home/pteng
      	DevicName = dev-nfs.yojoe.local:/home/pteng
@@ -3799,32 +2850,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AvailableInodes = 9169671
      	PercentageInodesUsed = 7
      
-     sysmon.linux:devicename=/mnt/filer2/pg-repo,type=filesystem
-     	MountPoint = /mnt/filer2/pg-repo
-     	DevicName = filer2.yojoe.local:/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer2/public,type=filesystem
-     	MountPoint = /mnt/filer2/public
-     	DevicName = filer2.yojoe.local:/public
-     	FilesytemType = nfs
-     	TotalMegabytes = 2654368
-     	UsedMegabytes = 2423807
-     	AvailableMegabytes = 230562
-     	PercentageSpaceUsed = 92
-     	TotalInodes = 1045285248
-     	UsedInodes = 46603971
-     	AvailableInodes = 998681277
-     	PercentageInodesUsed = 5
-     
      sysmon.linux:devicename=sda,type=io-device
      	Device = sda
      	SamplePeriodInSeconds = 60
@@ -3854,32 +2879,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	AverageWaitTimeInMillis = 81.95
      	AverageServiceTimeInMillis = 1.24
      	BandwidthUtilizationPercentage = 0.61
-     
-     sysmon.linux:devicename=/mnt/pg-repo,type=filesystem
-     	MountPoint = /mnt/pg-repo
-     	DevicName = pg-repo.yojoe.local:/shares/pg-repo
-     	FilesytemType = nfs
-     	TotalMegabytes = 5720063
-     	UsedMegabytes = 4399956
-     	AvailableMegabytes = 1320108
-     	PercentageSpaceUsed = 77
-     	TotalInodes = 732168000
-     	UsedInodes = 64116128
-     	AvailableInodes = 668051872
-     	PercentageInodesUsed = 9
-     
-     sysmon.linux:devicename=/mnt/filer1/design,type=filesystem
-     	MountPoint = /mnt/filer1/design
-     	DevicName = //filer3.yojoe.local/design
-     	FilesytemType = cifs
-     	TotalMegabytes = 5711230
-     	UsedMegabytes = 4719039
-     	AvailableMegabytes = 992192
-     	PercentageSpaceUsed = 83
-     	TotalInodes = 0
-     	UsedInodes = 0
-     	AvailableInodes = 0
-     	PercentageInodesUsed = null
      
      sysmon.linux:devicename=lo,type=net-device
      	BytesPerSecondReceived = 0
@@ -3928,19 +2927,6 @@ Sample output from [SimpleSysmonExample](/palantir/Sysmon/blob/master/example/co
      	PacketsPerSecondReceived = 0
      	PacketsPerSecondSent = 0
      	Timespan = 2002
-     
-     sysmon.linux:devicename=/mnt/qa,type=filesystem
-     	MountPoint = /mnt/qa
-     	DevicName = filer-qa.yojoe.local:/qa
-     	FilesytemType = nfs
-     	TotalMegabytes = 6567328
-     	UsedMegabytes = 5882581
-     	AvailableMegabytes = 684748
-     	PercentageSpaceUsed = 90
-     	TotalInodes = 629179908
-     	UsedInodes = 277998799
-     	AvailableInodes = 351181109
-     	PercentageInodesUsed = 45
      
      sysmon.linux:devicename=sdc,type=io-device
      	Device = sdc
