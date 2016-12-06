@@ -1,5 +1,3 @@
-![Palantir Logo](/palantir/Sysmon/wiki/palantir-masthead.png)
-
 # Sysmon - lightweight platform monitoring for Java VMs #
 
 ## About #
