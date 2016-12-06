@@ -1,8 +1,3 @@
-> Disclaimer: Palantir Technologies is not affiliated with, endorsed or sponsored by [Palantir.net](http://palantir.net/), Inc.
-> Palantir.net's website is http://palantir.net
-
-![Palantir Logo](/palantir/Sysmon/wiki/palantir-masthead.png)
-
 ## Start the daemon for local monitoring #
 
 Local monitoring is performed via an RMI connection and requires no special configuration. If you're running out of the git repo (assuming you've done a build), it will look something like this:
