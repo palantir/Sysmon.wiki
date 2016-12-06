@@ -1,8 +1,3 @@
-> Disclaimer: Palantir Technologies is not affiliated with, endorsed or sponsored by [Palantir.net](http://palantir.net/), Inc.
-> Palantir.net's website is http://palantir.net
-
-![Palantir Logo](/palantir/Sysmon/wiki/palantir-masthead.png)
-
 ## Working on the project in Eclipse #
 
 See [these instructions](Working on the project using Eclipse) to get Sysmon up and running in [Eclipse](http://eclipse.org)
@@ -39,7 +34,6 @@ The Linux monitoring implementation, ([com.palantir.opensource.sysmon.linux.Linu
 * [Network statistics](http://palantir.github.com/Sysmon/apidocs/index.html?com/palantir/opensource/sysmon/linux/LinuxNetStatJMXWrapper.html) - measures of network traffic.
 * [Linux VM statistics](http://palantir.github.com/Sysmon/apidocs/index.html?com/palantir/opensource/sysmon/linux/LinuxVMStatJMXWrapper.html) - performance measurements of the Linux virtual machine (not the Java VM), as provided by [vmstat](http://linux.die.net/man/8/vmstat)
 
-
 ## Extending for other platforms #
 
 Extending this framework for other platforms should be a fairly straightforward process.  Each type of platform monitor is implemented in its own class that implements the [Monitor](/palantir/Sysmon/blob/master/src/com/palantir/opensource/sysmon/Monitor.java) interface. 
@@ -49,5 +43,3 @@ All the `Monitor` classes for a given platform are managed by a class that imple
 Each `SystemMonitor` is integrated into the [SysmonDaemon](/palantir/Sysmon/blob/master/src/com/palantir/opensource/sysmon/SysmonDaemon.java) by adding an appropriate platform detection section to `SysmonDaemon#determinePlatformMonitor()`.  That method does the runtime selection of which `SystemMonitor` to invoke.
 
 See [LinuxMonitor](/palantir/Sysmon/blob/master/src/com/palantir/opensource/sysmon/linux/LinuxMonitor.java) as an example of a `SystemMonitor` implementation.  [LinuxEntropyLevelJMXWrapper](/palantir/Sysmon/blob/master/src/com/palantir/opensource/sysmon/linux/LinuxEntropyLevelJMXWrapper.java) is a simple example (reads from a file) of a `Monitor`; [LinuxVMStatJMXWrapper](/palantir/Sysmon/blob/master/src/com/palantir/opensource/sysmon/linux/LinuxVMStatJMXWrapper.java) is more complex example - it runs [vmstat](http://linux.die.net/man/8/vmstat) in a background thread and reads its output.
-
-
