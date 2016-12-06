@@ -1,8 +1,3 @@
-> Disclaimer: Palantir Technologies is not affiliated with, endorsed or sponsored by [Palantir.net](http://palantir.net/), Inc.
-> Palantir.net's website is http://palantir.net
-
-![Palantir Logo](/palantir/Sysmon/wiki/palantir-masthead.png)
-
 Eclipse integration is pretty easy to get going:
 
 1. go to where you have cloned Sysmon
